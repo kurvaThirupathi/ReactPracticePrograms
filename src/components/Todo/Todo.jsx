@@ -46,9 +46,9 @@ const Todo = () =>{
 
     }
     const editTodo = (id) => {
-    const selected = todoList.find((t) => t.id === id);
-    setTodo(selected.text);
-    setEditId(id);
+        const selected = todoList.find((t) => t.id === id);
+        setTodo(selected.text);
+        setEditId(id);
     
   };
     const deleteTodo = (id) =>{

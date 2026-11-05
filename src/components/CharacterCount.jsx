@@ -14,7 +14,7 @@ const CharacterCount = () => {
 
   return (
     <div className="cc">
-      <input value={text} onChange={onChange} maxLength={MAX} placeholder="Type here…" />
+      <input value={text} onChange={onChange} maxLength={MAX} placeholder={`Type here… ${MAX} Characters`} />
       {/* <div className={"count" + (text.length >= MAX ? " max" : "")}>
         {text.length} / {MAX}
       </div> */}

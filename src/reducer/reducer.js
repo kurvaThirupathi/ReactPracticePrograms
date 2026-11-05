@@ -1,5 +1,5 @@
 export const reducer=(state,acton)=>{
-    switch(isAction.type){
+    switch(acton.type){
         case "Login":
             return{
                 ...state,
