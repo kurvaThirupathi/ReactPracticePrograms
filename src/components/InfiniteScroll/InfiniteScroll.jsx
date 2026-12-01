@@ -14,16 +14,16 @@ const InfiniteScroll = () =>{
          if (!hasMore) return;
         try{
              setLoader(true);
-        const data = await fetch(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=12&page=${page}&sparkline=false`);
-        const json = await data.json();
-        if (json.length === 0) {
-        setHasMore(false);
-        return;
-      }
-       // console.log(json);
-        setCoinsData((prev) =>[...prev, ...json])
+            const data = await fetch(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=12&page=${page}&sparkline=false`);
+            const json = await data.json();
+            if (json.length === 0) {
+                    setHasMore(false);
+                    return;
+                }
+            // console.log(json);
+            setCoinsData((prev) =>[...prev, ...json])
            
-    }
+         }
 
 catch(error) {
 console.log("API Error:", error);

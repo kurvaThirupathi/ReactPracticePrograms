@@ -2,7 +2,9 @@ import React,{useState} from "react";
 
 const TicTac = () =>{
     const [board,setBoard]=useState(Array(9).fill(null));
-    const [isNext, setIsNext ] = useState(true);
+    const [isNext, setIsNext ] = useState(true); 
+    // player click the box start with 'X' so that the reason we mentioned the true
+
 
     const calculateWinner=(board)=>{
         const lines = [

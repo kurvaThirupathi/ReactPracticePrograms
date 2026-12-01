@@ -4,8 +4,8 @@ const Stopwatch = () => {
   const [time, setTime] = useState(0);
   const [running, setRunning] = useState(false);
 
-  const timerRef = useRef(null);
-   const startTimeRef = useRef(0);
+  const timerRef = useRef(null); // here every time will generate the returns timer id
+  const startTimeRef = useRef(0); // here calculate the timestamp
 
   useEffect(() => {
     if (running) {

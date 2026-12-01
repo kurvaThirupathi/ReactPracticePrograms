@@ -2,8 +2,8 @@ import React, { useState, useEffect } from "react";
 
 const SearchAPI = () => {
   const [query, setQuery] = useState("");
-  const [allUsers, setAllUsers] = useState([]);
-  const [users, setUsers] = useState([]);
+  const [allUsers, setAllUsers] = useState([]); // Stores all API users
+  const [users, setUsers] = useState([]); // Stores filtered users for display
   const [debouncedQuery, setDebouncedQuery] = useState("");
   
   const [loading, setLoading] = useState(false);
@@ -13,14 +13,12 @@ const SearchAPI = () => {
 const fetchUsers = async () => {
       setLoading(true);
       try {
-        const res = await fetch(
-          `https://jsonplaceholder.typicode.com/users`
-        );
+        const res = await fetch(`https://jsonplaceholder.typicode.com/users`);
         const data = await res.json();
           //console.log(data);
         // Filter based on search
         setAllUsers(data); // store full data
-        setUsers(data);
+        setUsers(data); // Stores filtered users for display
         // const filtered = data.filter(user =>
         //   user.name.toLowerCase().includes(debouncedQuery.toLowerCase())
         // );

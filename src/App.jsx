@@ -38,6 +38,8 @@ import ProgressbarValidation from './components/ProgressbarValidation'
 import Captcha from './components/Captcha'
 import VirtualList from './components/VirtualList'
 import TableNumbers from './components/TableNumbers'
+import ReadMore from './components/ReadMore'
+import OTP from './components/OTP'
 
 // function AppContent() {
 
@@ -92,7 +94,9 @@ function App() {
     {/* <ProgressbarValidation /> */}
     {/* <Captcha /> */}
     {/* <TableNumbers /> */}
-    <VirtualList />
+    {/* <VirtualList /> */}
+    {/* <ReadMore /> */}
+    <OTP />
     </>
   )
 }

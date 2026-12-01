@@ -7,11 +7,11 @@ const TrafficLight = () => {
     let timer;
 
     if (light === "red") {
-      timer = setTimeout(() => setLight("green"), 3000);
-    } else if (light === "green") {
       timer = setTimeout(() => setLight("yellow"), 3000);
+    } else if (light === "green") {
+      timer = setTimeout(() => setLight("red"), 3000);
     } else if (light === "yellow") {
-      timer = setTimeout(() => setLight("red"), 2000);
+      timer = setTimeout(() => setLight("green"), 2000);
     }
 
     return () => clearTimeout(timer);

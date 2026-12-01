@@ -4,6 +4,12 @@ import "./Theme.css"
 const Theme = () => {
   const [themeView, setThemeView] = useState("light");
 
+  // Apply theme to body-
+  useEffect(() => {
+    document.body.className = themeView;
+    localStorage.setItem("themeView", themeView);
+  }, [themeView]);
+
   // Load saved theme
   useEffect(() => {
     const savedTheme = localStorage.getItem("themeView");
@@ -12,11 +18,7 @@ const Theme = () => {
     }
   }, []);
 
-  // Apply theme to body
-  useEffect(() => {
-    document.body.className = themeView;
-    localStorage.setItem("themeView", themeView);
-  }, [themeView]);
+  
 
   const toggleTheme = () => {
     //setThemeView(prev => (prev === "light" ? "dark" : "light"));
